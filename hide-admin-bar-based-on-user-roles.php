@@ -13,8 +13,8 @@
  * Plugin URI:        https://wordpress.org/plugins/hide-admin-bar-based-on-user-roles/
  * Description:       Hide the WordPress Admin Bar for specific user roles, capabilities, or guests. Lightweight and works out of the box.
  * Version:           7.5.0
- * Author:            WPAnkit
- * Author URI:        https://wpankit.com/
+ * Author:            ApplyFilters
+ * Author URI:        https://applyfilters.com/
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain:       hide-admin-bar-based-on-user-roles

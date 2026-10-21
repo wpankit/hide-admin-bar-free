@@ -1,9 +1,9 @@
 === Hide Admin Bar Based on User Roles – Disable the WordPress Toolbar by Role or Capability ===
-Contributors: ankitmaru, siapanchal
+Contributors: applyfilters, ankitmaru, siapanchal
 Tags: hide admin bar, admin bar, toolbar, dashboard access, remove admin bar
 Plugin URI: https://wordpress.org/plugins/hide-admin-bar-based-on-user-roles/
-Author: WPAnkit
-Author URI: https://wpankit.com/
+Author: ApplyFilters
+Author URI: https://applyfilters.com/
 Requires at least: 5.5
 Tested up to: 7.1
 Requires PHP: 5.6
