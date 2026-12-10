@@ -5,9 +5,9 @@ Plugin URI: https://wordpress.org/plugins/hide-admin-bar-based-on-user-roles/
 Author: WPAnkit
 Author URI: https://wpankit.com/
 Requires at least: 5.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 5.6
-Stable tag: 7.5.0
+Stable tag: 7.5.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -154,6 +154,9 @@ No. Hide Admin Bar is completely free, with no locked features and no upsells.
 4. Admin cleanup: hide admin menu items, admin bar items, notices and dashboard widgets for each role.
 
 == Changelog ==
+
+= 7.5.1 =
+* Tested with WordPress 7.2.
 
 = 7.5.0 =
 * New: Admin cleanup tab. Hide admin menu items, admin bar items, admin notices and dashboard widgets for each role.
